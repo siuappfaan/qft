@@ -16,3 +16,6 @@ This is a static GitHub Pages app with a scheduled GitHub Actions data job. No n
 - Ground status is from the feed, not an airport stand or tow identification. Tracks are sampled only while the page is open.
 - GitHub Pages publication can lag workflow commits; the website reloads JSON every 60 seconds but new data arrives no faster than the scheduled job.
 - Do not upload confidential company data, credentials or proprietary fleet records to a public repository. Check corporate IT rules for access and use.
+
+### Fleet registration reference
+Upload `fleet.json` to repository root. The Fleet register lists known registrations, types, MSN, effectivity, variable and line number independently of live positions. The OpenSky feed currently does not provide registrations, so callsigns are never used to guess an aircraft identity. Live map entries will be enriched only when the feed supplies an exact registration. Confirm that fleet reference data is approved for public GitHub publication before uploading.

@@ -1,0 +1,1101 @@
+{
+  "source": "Fleet reference supplied by user, 07 Dec 2026",
+  "aircraft": [
+    {
+      "registration": "VH-XZA",
+      "type": "B737-800",
+      "effectivity": "60",
+      "variable": "YS058",
+      "msn": "39367",
+      "line": "4150"
+    },
+    {
+      "registration": "VH-XZB",
+      "type": "B737-800",
+      "effectivity": "61",
+      "variable": "YS059",
+      "msn": "39360",
+      "line": "4192"
+    },
+    {
+      "registration": "VH-XZC",
+      "type": "B737-800",
+      "effectivity": "62",
+      "variable": "YS060",
+      "msn": "39361",
+      "line": "4199"
+    },
+    {
+      "registration": "VH-XZD",
+      "type": "B737-800",
+      "effectivity": "63",
+      "variable": "YS061",
+      "msn": "39368",
+      "line": "4400"
+    },
+    {
+      "registration": "VH-XZE",
+      "type": "B737-800",
+      "effectivity": "64",
+      "variable": "YS062",
+      "msn": "39369",
+      "line": "4421"
+    },
+    {
+      "registration": "VH-XZF",
+      "type": "B737-800",
+      "effectivity": "65",
+      "variable": "YS063",
+      "msn": "39370",
+      "line": "4450"
+    },
+    {
+      "registration": "VH-XZG",
+      "type": "B737-800",
+      "effectivity": "66",
+      "variable": "YS064",
+      "msn": "39371",
+      "line": "4477"
+    },
+    {
+      "registration": "VH-XZH",
+      "type": "B737-800",
+      "effectivity": "67",
+      "variable": "YS065",
+      "msn": "39372",
+      "line": "4521"
+    },
+    {
+      "registration": "VH-XZI",
+      "type": "B737-800",
+      "effectivity": "68",
+      "variable": "YS066",
+      "msn": "39364",
+      "line": "4630"
+    },
+    {
+      "registration": "VH-XZJ",
+      "type": "B737-800",
+      "effectivity": "69",
+      "variable": "YS067",
+      "msn": "39365",
+      "line": "4669"
+    },
+    {
+      "registration": "VH-XZK",
+      "type": "B737-800",
+      "effectivity": "70",
+      "variable": "YS068",
+      "msn": "39366",
+      "line": "4705"
+    },
+    {
+      "registration": "VH-XZL",
+      "type": "B737-800",
+      "effectivity": "71",
+      "variable": "YS069",
+      "msn": "44573",
+      "line": "5009"
+    },
+    {
+      "registration": "VH-XZM",
+      "type": "B737-800",
+      "effectivity": "72",
+      "variable": "YS070",
+      "msn": "44574",
+      "line": "5018"
+    },
+    {
+      "registration": "VH-XZN",
+      "type": "B737-800",
+      "effectivity": "73",
+      "variable": "YS071",
+      "msn": "44575",
+      "line": "5060"
+    },
+    {
+      "registration": "VH-XZO",
+      "type": "B737-800",
+      "effectivity": "74",
+      "variable": "YS072",
+      "msn": "44576",
+      "line": "5108"
+    },
+    {
+      "registration": "VH-XZP",
+      "type": "B737-800",
+      "effectivity": "75",
+      "variable": "YS073",
+      "msn": "44577",
+      "line": "5164"
+    },
+    {
+      "registration": "VH-VXA",
+      "type": "B737-800",
+      "effectivity": "1",
+      "variable": "YC878",
+      "msn": "29551",
+      "line": "1042"
+    },
+    {
+      "registration": "VH-VXB",
+      "type": "B737-800",
+      "effectivity": "2",
+      "variable": "YC879",
+      "msn": "30101",
+      "line": "1045"
+    },
+    {
+      "registration": "VH-VXC",
+      "type": "B737-800",
+      "effectivity": "3",
+      "variable": "YC880",
+      "msn": "30897",
+      "line": "1049"
+    },
+    {
+      "registration": "VH-VXD",
+      "type": "B737-800",
+      "effectivity": "4",
+      "variable": "YC881",
+      "msn": "29552",
+      "line": "1063"
+    },
+    {
+      "registration": "VH-VXE",
+      "type": "B737-800",
+      "effectivity": "5",
+      "variable": "YC882",
+      "msn": "30899",
+      "line": "1071"
+    },
+    {
+      "registration": "VH-VXF",
+      "type": "B737-800",
+      "effectivity": "6",
+      "variable": "YC883",
+      "msn": "29553",
+      "line": "1096"
+    },
+    {
+      "registration": "VH-VXG",
+      "type": "B737-800",
+      "effectivity": "7",
+      "variable": "YC884",
+      "msn": "30901",
+      "line": "1102"
+    },
+    {
+      "registration": "VH-VXH",
+      "type": "B737-800",
+      "effectivity": "8",
+      "variable": "YC885",
+      "msn": "33478",
+      "line": "1137"
+    },
+    {
+      "registration": "VH-VXI",
+      "type": "B737-800",
+      "effectivity": "9",
+      "variable": "YC886",
+      "msn": "33479",
+      "line": "1141"
+    },
+    {
+      "registration": "VH-VXJ",
+      "type": "B737-800",
+      "effectivity": "10",
+      "variable": "YC887",
+      "msn": "33480",
+      "line": "1157"
+    },
+    {
+      "registration": "VH-VXK",
+      "type": "B737-800",
+      "effectivity": "11",
+      "variable": "YC888",
+      "msn": "33481",
+      "line": "1160"
+    },
+    {
+      "registration": "VH-VXL",
+      "type": "B737-800",
+      "effectivity": "12",
+      "variable": "YC889",
+      "msn": "33482",
+      "line": "1172"
+    },
+    {
+      "registration": "VH-VXM",
+      "type": "B737-800",
+      "effectivity": "13",
+      "variable": "YC890",
+      "msn": "33483",
+      "line": "1177"
+    },
+    {
+      "registration": "VH-VXN",
+      "type": "B737-800",
+      "effectivity": "14",
+      "variable": "YC891",
+      "msn": "33484",
+      "line": "1180"
+    },
+    {
+      "registration": "VH-VXO",
+      "type": "B737-800",
+      "effectivity": "15",
+      "variable": "YC892",
+      "msn": "33485",
+      "line": "1183"
+    },
+    {
+      "registration": "VH-VXP",
+      "type": "B737-800",
+      "effectivity": "16",
+      "variable": "YJ911",
+      "msn": "33722",
+      "line": "1324"
+    },
+    {
+      "registration": "VH-VXQ",
+      "type": "B737-800",
+      "effectivity": "17",
+      "variable": "YJ912",
+      "msn": "33723",
+      "line": "1335"
+    },
+    {
+      "registration": "VH-VXR",
+      "type": "B737-800",
+      "effectivity": "18",
+      "variable": "YJ913",
+      "msn": "33724",
+      "line": "1340"
+    },
+    {
+      "registration": "VH-VXS",
+      "type": "B737-800",
+      "effectivity": "19",
+      "variable": "YJ914",
+      "msn": "33725",
+      "line": "1352"
+    },
+    {
+      "registration": "VH-VXT",
+      "type": "B737-800",
+      "effectivity": "20",
+      "variable": "YJ915",
+      "msn": "33760",
+      "line": "1412"
+    },
+    {
+      "registration": "VH-VXU",
+      "type": "B737-800",
+      "effectivity": "21",
+      "variable": "YJ916",
+      "msn": "33761",
+      "line": "1420"
+    },
+    {
+      "registration": "VH-VYA",
+      "type": "B737-800",
+      "effectivity": "22",
+      "variable": "YJ917",
+      "msn": "33762",
+      "line": "1532"
+    },
+    {
+      "registration": "VH-VYB",
+      "type": "B737-800",
+      "effectivity": "23",
+      "variable": "YJ918",
+      "msn": "33763",
+      "line": "1534"
+    },
+    {
+      "registration": "VH-VYC",
+      "type": "B737-800",
+      "effectivity": "24",
+      "variable": "YJ919",
+      "msn": "33991",
+      "line": "1612"
+    },
+    {
+      "registration": "VH-VYD",
+      "type": "B737-800",
+      "effectivity": "25",
+      "variable": "YJ920",
+      "msn": "33992",
+      "line": "1706"
+    },
+    {
+      "registration": "VH-VYE",
+      "type": "B737-800",
+      "effectivity": "26",
+      "variable": "YJ921",
+      "msn": "33993",
+      "line": "1712"
+    },
+    {
+      "registration": "VH-VYF",
+      "type": "B737-800",
+      "effectivity": "27",
+      "variable": "YJ922",
+      "msn": "33994",
+      "line": "1727"
+    },
+    {
+      "registration": "VH-VYG",
+      "type": "B737-800",
+      "effectivity": "28",
+      "variable": "YJ923",
+      "msn": "33995",
+      "line": "1736"
+    },
+    {
+      "registration": "VH-VYH",
+      "type": "B737-800",
+      "effectivity": "29",
+      "variable": "YJ924",
+      "msn": "34180",
+      "line": "1815"
+    },
+    {
+      "registration": "VH-VYI",
+      "type": "B737-800",
+      "effectivity": "30",
+      "variable": "YJ925",
+      "msn": "34181",
+      "line": "1840"
+    },
+    {
+      "registration": "VH-VYJ",
+      "type": "B737-800",
+      "effectivity": "31",
+      "variable": "YJ926",
+      "msn": "34182",
+      "line": "1842"
+    },
+    {
+      "registration": "VH-VYK",
+      "type": "B737-800",
+      "effectivity": "32",
+      "variable": "YJ927",
+      "msn": "34183",
+      "line": "1846"
+    },
+    {
+      "registration": "VH-VYL",
+      "type": "B737-800",
+      "effectivity": "33",
+      "variable": "YJ928",
+      "msn": "34184",
+      "line": "1854"
+    },
+    {
+      "registration": "VH-VZA",
+      "type": "B737-800",
+      "effectivity": "34",
+      "variable": "YL561",
+      "msn": "34195",
+      "line": "2502"
+    },
+    {
+      "registration": "VH-VZB",
+      "type": "B737-800",
+      "effectivity": "35",
+      "variable": "YL562",
+      "msn": "34196",
+      "line": "2623"
+    },
+    {
+      "registration": "VH-VZC",
+      "type": "B737-800",
+      "effectivity": "36",
+      "variable": "YL563",
+      "msn": "34197",
+      "line": "2649"
+    },
+    {
+      "registration": "VH-VZD",
+      "type": "B737-800",
+      "effectivity": "37",
+      "variable": "YL564",
+      "msn": "34198",
+      "line": "2659"
+    },
+    {
+      "registration": "VH-VZE",
+      "type": "B737-800",
+      "effectivity": "38",
+      "variable": "YL565",
+      "msn": "34199",
+      "line": "2661"
+    },
+    {
+      "registration": "VH-VZF",
+      "type": "B737-800",
+      "effectivity": "39",
+      "variable": "YL566",
+      "msn": "34200",
+      "line": "2989"
+    },
+    {
+      "registration": "VH-VZG",
+      "type": "B737-800",
+      "effectivity": "40",
+      "variable": "YL567",
+      "msn": "34201",
+      "line": "3006"
+    },
+    {
+      "registration": "VH-VZH",
+      "type": "B737-800",
+      "effectivity": "41",
+      "variable": "YL568",
+      "msn": "34202",
+      "line": "3048"
+    },
+    {
+      "registration": "VH-VZI",
+      "type": "B737-800",
+      "effectivity": "42",
+      "variable": "YL569",
+      "msn": "34203",
+      "line": "3515"
+    },
+    {
+      "registration": "VH-VZJ",
+      "type": "B737-800",
+      "effectivity": "43",
+      "variable": "YL570",
+      "msn": "34185",
+      "line": "3542"
+    },
+    {
+      "registration": "VH-VZK",
+      "type": "B737-800",
+      "effectivity": "44",
+      "variable": "YL571",
+      "msn": "34204",
+      "line": "3552"
+    },
+    {
+      "registration": "VH-VZL",
+      "type": "B737-800",
+      "effectivity": "45",
+      "variable": "YL572",
+      "msn": "34194",
+      "line": "3621"
+    },
+    {
+      "registration": "VH-VZM",
+      "type": "B737-800",
+      "effectivity": "46",
+      "variable": "YL573",
+      "msn": "34192",
+      "line": "3644"
+    },
+    {
+      "registration": "VH-VZO",
+      "type": "B737-800",
+      "effectivity": "48",
+      "variable": "YL575",
+      "msn": "34191",
+      "line": "3692"
+    },
+    {
+      "registration": "VH-VZP",
+      "type": "B737-800",
+      "effectivity": "49",
+      "variable": "YL576",
+      "msn": "39362",
+      "line": "3714"
+    },
+    {
+      "registration": "VH-VZQ",
+      "type": "B737-800",
+      "effectivity": "50",
+      "variable": "YL577",
+      "msn": "39357",
+      "line": "3743"
+    },
+    {
+      "registration": "VH-VZR",
+      "type": "B737-800",
+      "effectivity": "51",
+      "variable": "YL578",
+      "msn": "34193",
+      "line": "3754"
+    },
+    {
+      "registration": "VH-VZS",
+      "type": "B737-800",
+      "effectivity": "52",
+      "variable": "YL579",
+      "msn": "39358",
+      "line": "3769"
+    },
+    {
+      "registration": "VH-VZT",
+      "type": "B737-800",
+      "effectivity": "53",
+      "variable": "YS051",
+      "msn": "34186",
+      "line": "3798"
+    },
+    {
+      "registration": "VH-VZU",
+      "type": "B737-800",
+      "effectivity": "54",
+      "variable": "YS052",
+      "msn": "34187",
+      "line": "3826"
+    },
+    {
+      "registration": "VH-VZV",
+      "type": "B737-800",
+      "effectivity": "55",
+      "variable": "YS053",
+      "msn": "34189",
+      "line": "3856"
+    },
+    {
+      "registration": "VH-VZW",
+      "type": "B737-800",
+      "effectivity": "56",
+      "variable": "YS054",
+      "msn": "39359",
+      "line": "3881"
+    },
+    {
+      "registration": "VH-VZX",
+      "type": "B737-800",
+      "effectivity": "57",
+      "variable": "YS055",
+      "msn": "34188",
+      "line": "3910"
+    },
+    {
+      "registration": "VH-VZY",
+      "type": "B737-800",
+      "effectivity": "58",
+      "variable": "YS056",
+      "msn": "39363",
+      "line": "3944"
+    },
+    {
+      "registration": "VH-VZZ",
+      "type": "B737-800",
+      "effectivity": "59",
+      "variable": "YS057",
+      "msn": "39445",
+      "line": "4010"
+    },
+    {
+      "registration": "VH-XZQ",
+      "type": "B737-800",
+      "effectivity": "76",
+      "variable": "YT471",
+      "msn": "44227",
+      "line": "5422"
+    },
+    {
+      "registration": "VH-XZR",
+      "type": "B737-800",
+      "effectivity": "77",
+      "variable": "YT472",
+      "msn": "44228",
+      "line": "5541"
+    },
+    {
+      "registration": "VH-XZS",
+      "type": "B737-800",
+      "effectivity": "78",
+      "variable": "YT473",
+      "msn": "44229",
+      "line": "5572"
+    },
+    {
+      "registration": "VH-XZT",
+      "type": "B737-800",
+      "effectivity": "79",
+      "variable": "YT474",
+      "msn": "44230",
+      "line": "5596"
+    },
+    {
+      "registration": "VH-ZNA",
+      "type": "B787-9",
+      "effectivity": "101",
+      "variable": "ZB269",
+      "msn": "39038",
+      "line": "615"
+    },
+    {
+      "registration": "VH-ZNB",
+      "type": "B787-9",
+      "effectivity": "102",
+      "variable": "ZB270",
+      "msn": "39039",
+      "line": "641"
+    },
+    {
+      "registration": "VH-ZNC",
+      "type": "B787-9",
+      "effectivity": "103",
+      "variable": "ZB271",
+      "msn": "39040",
+      "line": "655"
+    },
+    {
+      "registration": "VH-ZND",
+      "type": "B787-9",
+      "effectivity": "104",
+      "variable": "ZB272",
+      "msn": "63390",
+      "line": "669"
+    },
+    {
+      "registration": "VH-ZNE",
+      "type": "B787-9",
+      "effectivity": "105",
+      "variable": "ZB273",
+      "msn": "63391",
+      "line": "724"
+    },
+    {
+      "registration": "VH-ZNF",
+      "type": "B787-9",
+      "effectivity": "106",
+      "variable": "ZB274",
+      "msn": "36239",
+      "line": "742"
+    },
+    {
+      "registration": "VH-ZNG",
+      "type": "B787-9",
+      "effectivity": "107",
+      "variable": "ZB275",
+      "msn": "36240",
+      "line": "774"
+    },
+    {
+      "registration": "VH-ZNH",
+      "type": "B787-9",
+      "effectivity": "108",
+      "variable": "ZB276",
+      "msn": "36241",
+      "line": "778"
+    },
+    {
+      "registration": "VH-ZNI",
+      "type": "B787-9",
+      "effectivity": "109",
+      "variable": "ZB277",
+      "msn": "66073",
+      "line": "921"
+    },
+    {
+      "registration": "VH-ZNJ",
+      "type": "B787-9",
+      "effectivity": "110",
+      "variable": "ZB278",
+      "msn": "66074",
+      "line": "929"
+    },
+    {
+      "registration": "VH-ZNK",
+      "type": "B787-9",
+      "effectivity": "111",
+      "variable": "ZB279",
+      "msn": "66075",
+      "line": "941"
+    },
+    {
+      "registration": "VH-ZNL",
+      "type": "B787-9",
+      "effectivity": "112",
+      "variable": "ZB280",
+      "msn": "66076",
+      "line": "1019"
+    },
+    {
+      "registration": "VH-ZNM",
+      "type": "B787-9",
+      "effectivity": "113",
+      "variable": "ZB281",
+      "msn": "66077",
+      "line": "1035"
+    },
+    {
+      "registration": "VH-ZNN",
+      "type": "B787-9",
+      "effectivity": "114",
+      "variable": "ZB282",
+      "msn": "66078",
+      "line": "1051"
+    },
+    {
+      "registration": "VH-EBA",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "508",
+      "line": null
+    },
+    {
+      "registration": "VH-EBB",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "522",
+      "line": null
+    },
+    {
+      "registration": "VH-EBD",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "513",
+      "line": null
+    },
+    {
+      "registration": "VH-EBG",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "887",
+      "line": null
+    },
+    {
+      "registration": "VH-EBJ",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "940",
+      "line": null
+    },
+    {
+      "registration": "VH-EBK",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "945",
+      "line": null
+    },
+    {
+      "registration": "VH-EBL",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "976",
+      "line": null
+    },
+    {
+      "registration": "VH-EBM",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1061",
+      "line": null
+    },
+    {
+      "registration": "VH-EBN",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1094",
+      "line": null
+    },
+    {
+      "registration": "VH-EBO",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1169",
+      "line": null
+    },
+    {
+      "registration": "VH-EBP",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1174",
+      "line": null
+    },
+    {
+      "registration": "VH-EBQ",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1198",
+      "line": null
+    },
+    {
+      "registration": "VH-EBR",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1251",
+      "line": null
+    },
+    {
+      "registration": "VH-EBS",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1258",
+      "line": null
+    },
+    {
+      "registration": "VH-EBV",
+      "type": "A330-200",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1365",
+      "line": null
+    },
+    {
+      "registration": "VH-QPA",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "553",
+      "line": null
+    },
+    {
+      "registration": "VH-QPB",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "558",
+      "line": null
+    },
+    {
+      "registration": "VH-QPC",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "564",
+      "line": null
+    },
+    {
+      "registration": "VH-QPD",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "574",
+      "line": null
+    },
+    {
+      "registration": "VH-QPE",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "593",
+      "line": null
+    },
+    {
+      "registration": "VH-QPF",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "595",
+      "line": null
+    },
+    {
+      "registration": "VH-QPG",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "603",
+      "line": null
+    },
+    {
+      "registration": "VH-QPH",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "695",
+      "line": null
+    },
+    {
+      "registration": "VH-QPI",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "705",
+      "line": null
+    },
+    {
+      "registration": "VH-QPJ",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "712",
+      "line": null
+    },
+    {
+      "registration": "VH-QPK",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1067",
+      "line": null
+    },
+    {
+      "registration": "VH-QPL",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1173",
+      "line": null
+    },
+    {
+      "registration": "VH-QPM",
+      "type": "A330-300",
+      "effectivity": null,
+      "variable": null,
+      "msn": "1007",
+      "line": null
+    },
+    {
+      "registration": "VH-OQA",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "14",
+      "line": null
+    },
+    {
+      "registration": "VH-OQB",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "15",
+      "line": null
+    },
+    {
+      "registration": "VH-OQC",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "22",
+      "line": null
+    },
+    {
+      "registration": "VH-OQD",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "26",
+      "line": null
+    },
+    {
+      "registration": "VH-OQG",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "47",
+      "line": null
+    },
+    {
+      "registration": "VH-OQH",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "50",
+      "line": null
+    },
+    {
+      "registration": "VH-OQI",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "55",
+      "line": null
+    },
+    {
+      "registration": "VH-OQJ",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "62",
+      "line": null
+    },
+    {
+      "registration": "VH-OQK",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "63",
+      "line": null
+    },
+    {
+      "registration": "VH-OQL",
+      "type": "A380-800",
+      "effectivity": null,
+      "variable": null,
+      "msn": "74",
+      "line": null
+    },
+    {
+      "registration": "VH-OGA",
+      "type": "A321XLR",
+      "effectivity": null,
+      "variable": null,
+      "msn": "12323",
+      "line": null
+    },
+    {
+      "registration": "VH-OGB",
+      "type": "A321XLR",
+      "effectivity": null,
+      "variable": null,
+      "msn": "12427",
+      "line": null
+    },
+    {
+      "registration": "VH-OGC",
+      "type": "A321XLR",
+      "effectivity": null,
+      "variable": null,
+      "msn": "12594",
+      "line": null
+    },
+    {
+      "registration": "VH-OGD",
+      "type": "A321XLR",
+      "effectivity": null,
+      "variable": null,
+      "msn": "12668",
+      "line": null
+    },
+    {
+      "registration": "VH-OGE",
+      "type": "A321XLR",
+      "effectivity": null,
+      "variable": null,
+      "msn": "12762",
+      "line": null
+    },
+    {
+      "registration": "VH-OGF",
+      "type": "A321XLR",
+      "effectivity": null,
+      "variable": null,
+      "msn": "12835",
+      "line": null
+    },
+    {
+      "registration": "VH-OGG",
+      "type": "A321XLR",
+      "effectivity": null,
+      "variable": null,
+      "msn": "12853",
+      "line": null
+    }
+  ]
+}
