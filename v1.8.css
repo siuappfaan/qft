@@ -1,0 +1,8 @@
+/* Small, unobtrusive horizontal zoom control at the bottom centre of the map. */
+#mapPane .leaflet-top.leaflet-left{top:auto!important;bottom:13px!important;left:50%!important;transform:translateX(-50%);margin:0;z-index:600}
+#mapPane .leaflet-control-zoom{display:flex!important;flex-direction:row;opacity:.48!important;background:#1b344b!important;border:1px solid #a9c2d288!important;border-radius:11px!important;overflow:hidden;box-shadow:0 2px 10px #0002!important;margin:0!important;transition:opacity .18s ease}
+#mapPane .leaflet-control-zoom:hover,#mapPane .leaflet-control-zoom:focus-within{opacity:.9!important}
+#mapPane .leaflet-control-zoom a{display:block!important;width:29px!important;height:29px!important;line-height:29px!important;font-size:18px!important;background:#173047!important;color:white!important;border:0!important}
+#mapPane .leaflet-control-zoom a:first-child{border-right:1px solid #b4c8d344!important}
+@media(max-width:900px){.tabs{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 56px;gap:7px!important;padding:8px!important}.tabs button{min-height:43px!important;padding:8px!important;font-size:13px!important;white-space:nowrap}.tabs #expand{min-width:56px!important;font-size:23px!important;border-color:#87c6ed!important;background:#2c526f!important}.tabs button:not(#expand){min-width:0}#mapPane .leaflet-top.leaflet-left{bottom:10px!important}}
+@media(max-width:360px){.tabs{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) 50px}.tabs #expand{min-width:50px!important}.tabs button{font-size:12px!important}}
